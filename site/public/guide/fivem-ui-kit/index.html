@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Как сделать HUD для FiveM на React — разбор CEF.LAB | NIGHTCODE</title>
+  <meta name="description" content="Пошаговый разбор открытого FiveM UI-кита CEF.LAB: React, NUI, HUD, телефон, админ-панель, прозрачный фон, NUI-фокус и установка на сервер. Исходники на GitHub, живое демо.">
+  <link rel="canonical" href="https://djerbbb.github.io/nightcode/guide/fivem-ui-kit/">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <meta name="theme-color" content="#07090c">
+  <meta property="og:title" content="Как сделать HUD для FiveM на React — разбор CEF.LAB">
+  <meta property="og:description" content="Открытый FiveM UI-кит: React, NUI, HUD, телефон, админка. Установка, NUI-события, прозрачный фон и советы по кастомизации.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://djerbbb.github.io/nightcode/guide/fivem-ui-kit/">
+  <meta property="og:image" content="https://djerbbb.github.io/nightcode/media/hud.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top__inner">
+      <a class="brand" href="../../" aria-label="NIGHTCODE — на главную">
+        <span class="brand__mark">N</span>
+        <span class="brand__text">NIGHTCODE<small>game ui · mods</small></span>
+      </a>
+      <nav class="top__nav" aria-label="Разделы">
+        <a href="../../#work">Работы</a>
+        <a href="../../#services">Услуги</a>
+        <a href="../../demo/">Демо</a>
+        <a href="https://github.com/Djerbbb/nightcode" target="_blank" rel="noopener">GitHub</a>
+        <a class="top__cta" href="https://t.me/djerbbb" target="_blank" rel="noopener">Написать ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article>
+      <p class="eyebrow"><span class="dot"></span> ГАЙД · FIVEM · REACT · NUI</p>
+      <h1>Как сделать HUD для FiveM на React: разбор открытого CEF.LAB</h1>
+      <p class="lead">
+        FiveM NUI — это обычный веб-интерфейс в CEF. Значит, HUD, телефон и админку можно собирать
+        на React, TypeScript и Vite, а не на jQuery-плагинах из 2016 года. Ниже — как устроен
+        открытый кит CEF.LAB, как его поставить на сервер и что важно для NUI-фокуса.
+      </p>
+      <p class="meta">
+        <span>NIGHTCODE</span><span>обновлено 14.12.2026</span><span>чтение ~8 минут</span>
+      </p>
+
+      <figure>
+        <img src="../../media/hud.webp" alt="HUD CEF.LAB поверх официального кадра GTA V Enhanced в браузерном демо" loading="eager">
+        <figcaption>
+          Демо-стенд в браузере: HUD CEF.LAB поверх официального кадра GTA V Enhanced. В самом FiveM
+          фон отключается и NUI становится прозрачным.
+        </figcaption>
+      </figure>
+
+      <h2>Что такое NUI и почему React здесь работает</h2>
+      <p>
+        FiveM открывает HTML-страницу внутри встроенного Chromium (CEF) и может передавать ей
+        сообщения через <code>SendNUIMessage</code>. Это значит, что для интерфейса подходят те же
+        инструменты, что и для сайта: React, TypeScript, Vite, CSS-переменные, анимации и даже
+        локальные шрифты.
+      </p>
+      <p>
+        Главное отличие от сайта — прозрачность и фокус. NUI рисуется поверх игры, поэтому фон
+        должен быть прозрачным, а ввод — переключаться между игрой и интерфейсом через
+        <code>SetNuiFocus</code>.
+      </p>
+
+      <h2>Что внутри CEF.LAB</h2>
+      <ul class="checks">
+        <li><strong>HUD</strong> — имя, деньги, здоровье, броня, голод, жажда, выносливость, радар, время и локация.</li>
+        <li><strong>Телефон</strong> — домашний экран, сообщения, банк, работы, такси и настройки.</li>
+        <li><strong>Админ-панель</strong> — игроки, поиск, репорты, логи и быстрые действия.</li>
+        <li><strong>NUI-обвязка</strong> — готовые <code>fxmanifest.lua</code>, <code>client.lua</code> и <code>server.lua</code>.</li>
+      </ul>
+      <p>
+        Исходники лежат в <a href="https://github.com/Djerbbb/nightcode" target="_blank" rel="noopener">GitHub</a>
+        под MIT, а живое демо можно открыть в
+        <a href="../../demo/">браузере</a>.
+      </p>
+
+      <figure>
+        <img src="../../media/admin.webp" alt="Админ-панель CEF.LAB" loading="lazy">
+        <figcaption>Админ-панель: игроки, репорты, логи и быстрые действия.</figcaption>
+      </figure>
+
+      <h2>Структура ресурса</h2>
+      <pre><code>ceflab-ui/
+├── fxmanifest.lua
+├── client.lua
+├── server.lua
+└── web/
+    ├── index.html
+    └── assets/…</code></pre>
+      <p>Манифест подключает страницу и клиентские скрипты:</p>
+      <pre><code>fx_version 'cerulean'
+game 'gta5'
+lua54 'yes'
+
+ui_page 'web/index.html'
+
+files {
+  'web/index.html',
+  'web/assets/*',
+  'web/backdrop.jpg'
+}
+
+client_script 'client.lua'
+server_script 'server.lua'</code></pre>
+      <p>
+        Для продакшена <code>backdrop.jpg</code> можно убрать: в FiveM он не показывается — фон
+        скрывается автоматически, как только страница видит <code>window.invokeNative</code>.
+      </p>
+
+      <h2>Установка за пять шагов</h2>
+      <ol class="steps">
+        <li>Скопируйте папку <code>fivem/</code> в <code>resources/ceflab-ui</code>.</li>
+        <li>Добавьте в <code>server.cfg</code> строку <code>ensure ceflab-ui</code>.</li>
+        <li>Перезапустите сервер. В консоли должна появиться строка запуска ресурса.</li>
+        <li>
+          В игре используйте команды:
+          <code>/ceflab_phone</code>, <code>/ceflab_admin</code>, <code>/ceflab_hud</code>.
+        </li>
+        <li>
+          Клавиши по умолчанию: <code>F1</code> — телефон, <code>F2</code> — админка,
+          <code>F6</code> — HUD. Они меняются в <code>client.lua</code>.
+        </li>
+      </ol>
+
+      <h2>Как передать данные игрока</h2>
+      <p>
+        В <code>client.lua</code> уже есть демо-отправка <code>setPlayer</code>. Для реального
+        сервера замените её на данные из ESX, QBCore, Qbox или собственной БД:
+      </p>
+      <pre><code>SendNUIMessage({
+  action = 'setPlayer',
+  data = {
+    id = GetPlayerServerId(PlayerId()),
+    name = GetPlayerName(PlayerId()),
+    job = 'Механик',
+    cash = 12450,
+    bank = 248900,
+    health = 86,
+    armor = 62,
+    hunger = 71,
+    thirst = 58,
+    stamina = 84
+  }
+})</code></pre>
+      <p>
+        HUD обновляется реактивно: React сам перерисует нужные поля, а не будет каждую секунду
+        перестраивать всю страницу.
+      </p>
+
+      <h2>NUI-фокус: где обычно ломается интерфейс</h2>
+      <p>Три вещи, которые я проверил в CEF.LAB:</p>
+      <ul class="checks">
+        <li>
+          <strong>Закрытие окна.</strong> Кнопка закрытия и клавиша <code>Escape</code> вызывают
+          NUI-колбэк <code>closePhone</code> / <code>closeAdmin</code>, а Lua снимает фокус через
+          <code>SetNuiFocus(false, false)</code>.
+        </li>
+        <li>
+          <strong>Прозрачный фон.</strong> В браузере показывается стенд с кадром GTA V, а в FiveM
+          (<code>window.invokeNative</code>) скрываются фон, демо-панель и подписи.
+        </li>
+        <li>
+          <strong>Админ-команда.</strong> Команда <code>/admin</code> на сервере отправляет
+          клиентское событие <code>ceflab:openAdmin</code>. Перед продакшеном добавьте проверку
+          прав через ACE, ESX, QBCore или Qbox.
+        </li>
+      </ul>
+
+      <h2>Что важно для производительности</h2>
+      <ul class="checks">
+        <li>Держите HUD на CSS-переменных и <code>transform</code> / <code>opacity</code>, без тяжёлых перерисовок.</li>
+        <li>Не подключайте одновременно несколько CSS-фреймворков: в ките чистый CSS и один React-бандл.</li>
+        <li>Тяжёлые анимации и эффекты выключайте, когда окно закрыто.</li>
+        <li>Шрифты можно положить локально в <code>web/assets</code>, чтобы NUI не зависел от интернета.</li>
+      </ul>
+
+      <h2>Нужен интерфейс под ваш сервер?</h2>
+      <p>
+        CEF.LAB — бесплатное ядро. Если нужен кастомный HUD, телефон, админка, интеграция с
+        ESX/QBCore/Qbox или сервер под ключ — напишите
+        <a href="https://t.me/djerbbb" target="_blank" rel="noopener">@djerbbb</a>.
+        Работаю по тексту, 50% вперёд и 50% после демо, исходники после финальной оплаты.
+      </p>
+      <div class="buttons">
+        <a class="btn btn--lime" href="../../demo/">Открыть живое демо ↗</a>
+        <a class="btn btn--line" href="https://github.com/Djerbbb/nightcode" target="_blank" rel="noopener">Исходники на GitHub</a>
+        <a class="btn btn--line" href="https://t.me/djerbbb" target="_blank" rel="noopener">Обсудить проект</a>
+      </div>
+
+      <h2>Частые вопросы</h2>
+      <details open>
+        <summary>Это правда работает в FiveM?</summary>
+        <p>
+          Ресурс собран как NUI-страница с <code>fxmanifest.lua</code> и Lua-обвязкой; браузерное
+          демо и NUI-режим (прозрачность, скрытие демо-панели, F1/F2/Escape) проверены. Запуск в
+          GTA V на тестовом сервере требует ключ Cfx.re и проверяется отдельно.
+        </p>
+      </details>
+      <details>
+        <summary>Можно без React?</summary>
+        <p>
+          Да: соберите проект в статические файлы и положите в <code>web/</code>. NUI работает с
+          любым HTML/CSS/JS. React просто удобнее для состояния и переиспользуемых компонентов.
+        </p>
+      </details>
+      <details>
+        <summary>Можно ли использовать коммерчески?</summary>
+        <p>
+          Код — MIT: можно использовать на своих серверах, менять и форкать. Сторонние изображения
+          и торговые марки остаются у правообладателей.
+        </p>
+      </details>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="brand" href="../../">
+        <span class="brand__mark">N</span>
+        <span class="brand__text">NIGHTCODE<small>game ui · mods</small></span>
+      </a>
+      <p>FiveM UI · Minecraft · CS2 · Discord · лаунчеры. Делаю сам, отвечаю текстом.</p>
+      <p class="footer__small">© 2026 NIGHTCODE · <a href="../../">на главную</a></p>
+    </div>
+  </footer>
+</body>
+</html>

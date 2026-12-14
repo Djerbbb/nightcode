@@ -1060,6 +1060,7 @@ function Footer() {
           <a href="#work">Работы</a>
           <a href="#services">Услуги</a>
           <a href="#faq">FAQ</a>
+          <a href="./guide/fivem-ui-kit/">Гайд по FiveM UI</a>
           <a href={TELEGRAM_URL} target="_blank" rel="noopener">
             Telegram
           </a>
