@@ -34,9 +34,9 @@
 >
 > Внутри: игрок/деньги/статы/радар, телефон с сообщениями, банком, работами и такси, админка с игроками, репортами и логами. Есть `fxmanifest.lua`, client/server Lua и NUI-события.
 >
-> Демо: `https://dsh-laptop.tail2bd678.ts.net:8443/demo/`  
-> Лендинг: `https://dsh-laptop.tail2bd678.ts.net:8443/`  
-> Исходники: `https://dsh-laptop.tail2bd678.ts.net:8443/downloads/nightcode-fivem-ui-kit.zip`
+> Демо: `https://djerbbb.github.io/nightcode/demo/`  
+> Лендинг: `https://djerbbb.github.io/nightcode/`  
+> Исходники: `https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip`
 >
 > MIT. Можно использовать на своих серверах. Кастомные интерфейсы, интеграции с ESX/QBCore/Qbox и сборка под ключ — пишите в Telegram `@djerbbb`.
 
@@ -58,9 +58,9 @@
 > - `fxmanifest.lua`, `client.lua`, `server.lua` included
 > - NUI events: `openPhone`, `closePhone`, `openAdmin`, `closeAdmin`, `toggleHud`, `setPlayer`
 >
-> **Demo:** `https://dsh-laptop.tail2bd678.ts.net:8443/demo/`  
-> **Source (MIT):** `https://dsh-laptop.tail2bd678.ts.net:8443/downloads/nightcode-fivem-ui-kit.zip`  
-> **Landing / custom work:** `https://dsh-laptop.tail2bd678.ts.net:8443/`
+> **Demo:** `https://djerbbb.github.io/nightcode/demo/`  
+> **Source (MIT):** `https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip`  
+> **Landing / custom work:** `https://djerbbb.github.io/nightcode/`
 >
 > The demo data is mock data. The HUD accepts `setPlayer`; wire it to your framework and permissions for production.
 >
@@ -76,7 +76,7 @@
 >
 > HUD with stats/radar, phone with bank/jobs/taxi, admin panel with reports/logs. React 19 + TypeScript + Vite, NUI included.
 >
-> Demo: `https://dsh-laptop.tail2bd678.ts.net:8443/demo/` · Source: `https://dsh-laptop.tail2bd678.ts.net:8443/downloads/nightcode-fivem-ui-kit.zip`
+> Demo: `https://djerbbb.github.io/nightcode/demo/` · Source: `https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip`
 >
 > Custom UI / ESX/QBCore/Qbox integrations — DM or Telegram `@djerbbb`.
 
@@ -86,8 +86,8 @@
 >
 > Внутри: деньги/статы/радар, телефон с банком, работами и такси, админка с игроками и репортами. Есть `fxmanifest.lua`, Lua-обвязка и NUI-события. MIT — можно брать на свой сервер.
 >
-> Демо: `https://dsh-laptop.tail2bd678.ts.net:8443/`  
-> Исходники: `https://dsh-laptop.tail2bd678.ts.net:8443/downloads/nightcode-fivem-ui-kit.zip`
+> Демо: `https://djerbbb.github.io/nightcode/`  
+> Исходники: `https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip`
 >
 > Если нужен кастомный интерфейс под ваш сервер, интеграция с ESX/QBCore/Qbox или сборка под ключ — пишите в Telegram `@djerbbb`. Работаю по 50% предоплате, без звонков.
 
@@ -95,7 +95,7 @@
 
 > Привет. Делаю кастомные плагины и оптимизацию для Paper/Folia: механики, мини-игры, TPS/лаги, донат-интеграции (ЮKassa/Telegram), сборка сервера под ключ.
 >
-> Не плагин за 500 ₽: беру задачи, где важны стабильность, производительность и удержание игроков. Есть примеры интерфейсов и работ: `https://dsh-laptop.tail2bd678.ts.net:8443/`.
+> Не плагин за 500 ₽: беру задачи, где важны стабильность, производительность и удержание игроков. Есть примеры интерфейсов и работ: `https://djerbbb.github.io/nightcode/`.
 >
 > Если у вас есть сервер с онлайном 50+ и болит TPS, лаги или кастомная механика — напишите, посмотрю бесплатно и скажу, что можно сделать. Telegram `@djerbbb`.
 
@@ -105,7 +105,7 @@
 
 > Привет. Пишу кастомные плагины и сборки для CS2/SourceMod: режимы, магазин/донат, кейсы, статистика, античит-конфиги, интеграции с MySQL/LR WEB.
 >
-> Есть портфолио и примеры работ: `https://dsh-laptop.tail2bd678.ts.net:8443/`. Работаю по ТЗ, 50% предоплата, исходники после сдачи. Без читов и обхода лицензий — только серверная разработка.
+> Есть портфолио и примеры работ: `https://djerbbb.github.io/nightcode/`. Работаю по ТЗ, 50% предоплата, исходники после сдачи. Без читов и обхода лицензий — только серверная разработка.
 >
 > Если нужен плагин под ваш сервер или доработка существующего — напишите, обсудим. Telegram `@djerbbb`.
 
@@ -115,7 +115,7 @@
 
 > Делаю ботов для игровых сообществ: верификация, роли, тикеты, статус сервера, донат-алерты, модерация. Node.js/TypeScript, база, админка.
 >
-> Плюс могу собрать всё в одном стиле: бот + лендинг + лаунчер. Примеры тут: `https://dsh-laptop.tail2bd678.ts.net:8443/`.
+> Плюс могу собрать всё в одном стиле: бот + лендинг + лаунчер. Примеры тут: `https://djerbbb.github.io/nightcode/`.
 >
 > Если нужен бот под ваш сервер — напишите в Telegram `@djerbbb`, обсудим ТЗ текстом.
 
@@ -125,7 +125,7 @@
 >
 > Если у тебя или знакомых есть сервер, которому нужен HUD/телефон/админка или кастомный плагин — скинь, пожалуйста, контакт или перешли это сообщение. Первым 3 клиентам сделаю дешевле за отзыв.
 >
-> Демо: `https://dsh-laptop.tail2bd678.ts.net:8443/`
+> Демо: `https://djerbbb.github.io/nightcode/`
 
 **Кому:** 5–10 знакомых, которые играют в GTA RP, Minecraft, CS2 или админят серверы. Не писать всем подряд.
 

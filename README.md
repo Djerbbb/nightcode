@@ -15,9 +15,11 @@ Next.js не нужен: Vite + React 19 + TypeScript + чистый CSS. Соб
 - **Живое демо** — `docs/demo/index.html` (или GitHub Pages после публикации).
 
 **Публичные ссылки сейчас:**
-- Лендинг: https://dsh-laptop.tail2bd678.ts.net:8443/
-- Демо: https://dsh-laptop.tail2bd678.ts.net:8443/demo/
-- Исходники архивом (MIT): https://dsh-laptop.tail2bd678.ts.net:8443/downloads/nightcode-fivem-ui-kit.zip
+- Лендинг: https://djerbbb.github.io/nightcode/
+- Демо: https://djerbbb.github.io/nightcode/demo/
+- GitHub: https://github.com/Djerbbb/nightcode
+- Исходники архивом (MIT): https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip
+- Резервное зеркало (Tailscale): https://dsh-laptop.tail2bd678.ts.net:8443/
 
 ![Админ-панель](screens/06-admin.png)
 

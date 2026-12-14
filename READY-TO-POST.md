@@ -3,9 +3,9 @@
 Скопируй и отправь от своего аккаунта. Где реклама запрещена — не постим; лучше ответить в теме «ищу разработчика».
 
 Ссылки:
-- Лендинг: https://dsh-laptop.tail2bd678.ts.net:8443/
-- Демо: https://dsh-laptop.tail2bd678.ts.net:8443/demo/
-- Исходники (MIT): https://dsh-laptop.tail2bd678.ts.net:8443/downloads/nightcode-fivem-ui-kit.zip
+- Лендинг: https://djerbbb.github.io/nightcode/
+- Демо: https://djerbbb.github.io/nightcode/demo/
+- Исходники (MIT): https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip
 - Связь: @djerbbb
 
 ---
@@ -14,7 +14,7 @@
 
 > Сделал открытый UI-кит для FiveM: HUD, телефон и админ-панель на React. Можно потыкать в браузере.
 >
-> Демо: https://dsh-laptop.tail2bd678.ts.net:8443/demo/
+> Демо: https://djerbbb.github.io/nightcode/demo/
 >
 > Если у тебя или знакомых есть игровой сервер — пусть напишут в @djerbbb. Делаю ещё Minecraft-плагины, CS2 и Discord-ботов.
 
@@ -24,8 +24,8 @@
 
 > Released a free open-source React UI kit for FiveM: HUD, phone (messages/bank/jobs/taxi) and admin panel (players/reports/logs/actions). React 19 + TypeScript + Vite, NUI + Lua included, MIT.
 >
-> Demo: https://dsh-laptop.tail2bd678.ts.net:8443/demo/
-> Source: https://dsh-laptop.tail2bd678.ts.net:8443/downloads/nightcode-fivem-ui-kit.zip
+> Demo: https://djerbbb.github.io/nightcode/demo/
+> Source: https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip
 >
 > Custom UI / ESX-QBCore-Qbox integrations: Telegram @djerbbb. 50% upfront, text-only, RU card.
 
@@ -35,7 +35,7 @@
 
 > Делаю кастомные плагины и оптимизацию для Paper/Folia: механики, мини-игры, TPS/лаги, донат-интеграции, сборка под ключ. Не плагин за 500 ₽ — беру задачи, где важны стабильность и удержание.
 >
-> Примеры и цены: https://dsh-laptop.tail2bd678.ts.net:8443/
+> Примеры и цены: https://djerbbb.github.io/nightcode/
 >
 > Если у тебя сервер с онлайном 50+ и болит TPS или нужна кастомная механика — напиши в @djerbbb, посмотрю бесплатно.
 
@@ -45,7 +45,7 @@
 
 > Пишу кастомные плагины и сборки для CS2/SourceMod: режимы, магазин/донат, кейсы, статистика, античит-конфиги, MySQL/LR WEB. Без читов и обхода лицензий.
 >
-> Портфолио и цены: https://dsh-laptop.tail2bd678.ts.net:8443/
+> Портфолио и цены: https://djerbbb.github.io/nightcode/
 >
 > Нужен плагин или доработка — напиши в @djerbbb, обсудим ТЗ текстом.
 
@@ -55,7 +55,7 @@
 
 > Делаю ботов для игровых сообществ: верификация, роли, тикеты, статус сервера, донат-алерты, модерация. Node.js/TypeScript, база, админка. Плюс могу собрать всё в один стиль: бот + лендинг + лаунчер.
 >
-> Примеры: https://dsh-laptop.tail2bd678.ts.net:8443/
+> Примеры: https://djerbbb.github.io/nightcode/
 >
 > Если нужен бот под твой сервер — напиши в @djerbbb.
 
@@ -67,7 +67,7 @@
 >
 > Если у тебя или знакомых есть сервер, которому нужен HUD/телефон/админка или кастомный плагин — скинь контакт или перешли это сообщение. Первым 3 клиентам сделаю дешевле за отзыв.
 >
-> Демо: https://dsh-laptop.tail2bd678.ts.net:8443/demo/
+> Демо: https://djerbbb.github.io/nightcode/demo/
 
 ---
 
