@@ -611,6 +611,44 @@ ul {
   margin-top: 26px;
 }
 
+.video-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 18px;
+  align-items: center;
+  margin-top: 26px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.012));
+}
+
+.video-card__copy .eyebrow { margin-bottom: 9px; }
+
+.video-card__copy h3 {
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+.video-card__copy p {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.video-card__player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #000;
+  object-fit: cover;
+}
+
 .price-pills {
   display: flex;
   flex-wrap: wrap;
@@ -1672,6 +1710,7 @@ ul {
   .fivem-showcase { grid-template-columns: 1fr; }
   .fivem-showcase__side { display: none; }
   .feature-row { grid-template-columns: 1fr; }
+  .video-card { grid-template-columns: 1fr; }
   .minecraft-layout, .cs-layout { grid-template-columns: 1fr; gap: 34px; }
   .cs-visual { order: -1; }
   .more-grid { grid-template-columns: 1fr; }

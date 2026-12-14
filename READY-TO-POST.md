@@ -5,6 +5,7 @@
 Ссылки:
 - Лендинг: https://djerbbb.github.io/nightcode/
 - Демо: https://djerbbb.github.io/nightcode/demo/
+- Видео (20 сек): https://djerbbb.github.io/nightcode/downloads/nightcode-demo.webm
 - Исходники (MIT): https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip
 - Связь: @djerbbb
 
@@ -15,6 +16,7 @@
 > Сделал открытый UI-кит для FiveM: HUD, телефон и админ-панель на React. Можно потыкать в браузере.
 >
 > Демо: https://djerbbb.github.io/nightcode/demo/
+> Видео: https://djerbbb.github.io/nightcode/downloads/nightcode-demo.webm
 >
 > Если у тебя или знакомых есть игровой сервер — пусть напишут в @djerbbb. Делаю ещё Minecraft-плагины, CS2 и Discord-ботов.
 
