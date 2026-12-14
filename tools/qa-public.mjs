@@ -1,0 +1,13 @@
+﻿import { chromium } from "../../pervyi-offer/tools/node_modules/playwright-core/index.mjs";
+const browser = await chromium.launch({ executablePath: "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", headless: true, args: ["--no-sandbox", "--disable-gpu"] });
+const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+const errors=[]; page.on("pageerror", e=>errors.push(e.message));
+await page.goto("https://djerbbb.github.io/nightcode/", { waitUntil: "networkidle", timeout: 90000 });
+await page.waitForTimeout(800);
+const landing=await page.evaluate(()=>({rows:document.querySelectorAll(".service-row").length,stack:document.querySelectorAll(".stack-card").length,title:document.title,cs2:!!document.querySelector('a[href="./cs2/"]')}));
+console.log("landing",JSON.stringify(landing),"errors",errors.length);
+const mc=await page.goto("https://djerbbb.github.io/nightcode/minecraft/", { waitUntil: "domcontentloaded", timeout: 60000 });
+console.log("minecraft",mc?.status(), await page.title());
+const cs=await page.goto("https://djerbbb.github.io/nightcode/cs2/", { waitUntil: "domcontentloaded", timeout: 60000 });
+console.log("cs2",cs?.status());
+await browser.close();
