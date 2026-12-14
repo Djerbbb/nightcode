@@ -548,7 +548,7 @@ button {
 }
 
 .hero__copy {
-  max-width: 960px;
+  max-width: 1040px;
 }
 
 .hero__eyebrow {
@@ -558,7 +558,7 @@ button {
 .hero h1 {
   color: var(--paper);
   font-family: var(--display);
-  font-size: clamp(44px, 6.2vw, 94px);
+  font-size: clamp(36px, 5vw, 74px);
   font-weight: 600;
   letter-spacing: -0.065em;
   line-height: 0.94;
@@ -2168,7 +2168,7 @@ button {
   }
 
   .hero__copy {
-    max-width: 900px;
+    max-width: 960px;
   }
 
   .service-browser {
@@ -2297,7 +2297,7 @@ button {
   }
 
   .hero h1 {
-    font-size: clamp(42px, 13vw, 72px);
+    font-size: clamp(32px, 9vw, 48px);
   }
 
   .hero__lead {
@@ -2461,7 +2461,7 @@ button {
   }
 
   .hero h1 {
-    font-size: clamp(39px, 13.5vw, 58px);
+    font-size: clamp(30px, 9vw, 40px);
   }
 
   .hero__actions {

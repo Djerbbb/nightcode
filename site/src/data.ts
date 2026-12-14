@@ -20,7 +20,7 @@ export const services: Service[] = [
     subtitle: "HUD · телефон · админка · NUI",
     description:
       "Кастомные интерфейсы для FiveM на React: HUD, телефон, админ-панель, меню работ. NUI-обвязка и Lua-события уже внутри; в игре фон прозрачный.",
-    price: "9 900–49 900 ₽",
+    price: "Цена договорная",
     image: "./media/hud.webp",
     features: [
       "React 19 + TypeScript + Vite",
@@ -36,7 +36,7 @@ export const services: Service[] = [
     subtitle: "Next.js · React · Supabase",
     description:
       "Дашборды, личные кабинеты, админки и мини-SaaS: авторизация, роли, база, графики, real-time, edge-функции и локальная синхронизация.",
-    price: "от 24 900 ₽",
+    price: "Цена договорная",
     image: "./media/admin.webp",
     features: [
       "Next.js 15 + React 19 + TypeScript",
@@ -52,7 +52,7 @@ export const services: Service[] = [
     subtitle: "Дизайн · вёрстка · публикация",
     description:
       "Лендинг для студии или игрового сервера, портфолио, сайт-визитка. Индивидуальный дизайн, адаптив, анимации, SEO и деплой на GitHub Pages.",
-    price: "9 900–24 900 ₽",
+    price: "Цена договорная",
     image: "./media/site-preview.webp",
     features: [
       "Индивидуальный дизайн и адаптив",
@@ -68,7 +68,7 @@ export const services: Service[] = [
     subtitle: "Telegram · Discord · веб-админка",
     description:
       "Боты для сообществ: верификация, роли, тикеты, уведомления, статус сервера. При необходимости — веб-админка, Supabase и AI-ассистент.",
-    price: "9 900–29 900 ₽",
+    price: "Цена договорная",
     image: "./media/discord.webp",
     fit: "contain",
     features: [
@@ -85,7 +85,7 @@ export const services: Service[] = [
     subtitle: "Windows · Android · Capacitor",
     description:
       "Упаковываю веб-приложение в Windows-приложение на Electron или Android-приложение на Capacitor. Сборка, исходники и инструкция; без публикации в сторах.",
-    price: "9 900–19 900 ₽",
+    price: "Цена договорная",
     image: "./media/launcher.webp",
     fit: "contain",
     features: [
@@ -102,7 +102,7 @@ export const services: Service[] = [
     subtitle: "Fabric · NeoForge · Paper",
     description:
       "Кастомные моды и плагины: предметы, команды, простые механики, конфиги и интеграции. Сначала рабочий прототип и тест на сервере, потом расширение.",
-    price: "от 5 900 ₽",
+    price: "Цена договорная",
     image: "./media/mc-hero.webp",
     features: [
       "Fabric / NeoForge / Paper",

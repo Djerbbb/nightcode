@@ -40,7 +40,7 @@
 
 > Делаю кастомные моды и плагины для Minecraft: Fabric, NeoForge, Paper. Предметы, команды, простые механики, конфиги и интеграции. Сначала рабочий прототип и тест на сервере, потом расширение.
 >
-> Цены и детали: https://djerbbb.github.io/nightcode/minecraft/
+> Детали и условия: https://djerbbb.github.io/nightcode/minecraft/
 >
 > Нужна механика или доработка — напиши в @djerbbb, обсудим ТЗ.
 

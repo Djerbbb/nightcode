@@ -260,12 +260,12 @@ function Hero() {
           >
             <p className="eyebrow hero__eyebrow">
               <span className="status-dot" />
-              NIGHTCODE / FULL-CYCLE DEVELOPER
+              NIGHTCODE / ВЕБ-РАЗРАБОТКА И ИНТЕРФЕЙСЫ
             </p>
             <h1>
-              <span>Не просто мод.</span>
+              <span>Разработка интерфейсов</span>
               <span className="hero__accent">
-                Часть игры<em>.</em>
+                и веб-приложений<em>.</em>
               </span>
             </h1>
             <p className="hero__lead">
@@ -380,11 +380,9 @@ function Work() {
         <Reveal>
           <SectionHead
             index="01"
-            kicker="ИЗБРАННОЕ / FIVEM"
+            kicker="ПРИМЕР РАБОТЫ / FIVEM"
             title={
-              <>
-                CEF.LAB — интерфейс, который выглядит <span className="text-lime">как часть игры.</span>
-              </>
+              <>FiveM UI-кит <span className="text-lime">CEF.LAB</span></>
             }
             lead={
               <>
@@ -402,7 +400,7 @@ function Work() {
               <img className="work-card__image" src="./media/hud.webp" alt="HUD CEF.LAB поверх GTA V Enhanced" />
               <span className="work-tag">01 / HUD</span>
               <div className="work-caption">
-                <span className="work-caption__title">Живой HUD</span>
+                <span className="work-caption__title">HUD</span>
                 <span className="work-caption__meta">статы · деньги · радар</span>
               </div>
             </SpotlightCard>
@@ -417,9 +415,9 @@ function Work() {
                 </span>
               </div>
               <h3>
-                Интерфейс, который
+                HUD, телефон
                 <br />
-                не спорит с игрой.
+                и админка для FiveM.
               </h3>
               <p>
                 HUD, телефон и админ-панель для FiveM. React 19, TypeScript, Vite и Lua-обвязка уже
@@ -465,7 +463,7 @@ function Work() {
               <img className="work-card__image" src="./media/admin.webp" alt="Админ-панель CEF.LAB" />
               <span className="work-tag">03 / АДМИН-ПАНЕЛЬ</span>
               <div className="work-caption">
-                <span className="work-caption__title">Админка без визуального шума</span>
+                <span className="work-caption__title">Админ-панель</span>
                 <span className="work-caption__meta">игроки · репорты · логи</span>
               </div>
             </SpotlightCard>
@@ -522,15 +520,11 @@ function Services({ onChoose }: { onChoose: (label: string) => void }) {
         <Reveal>
           <SectionHead
             index="02"
-            kicker="ЧТО Я ДЕЛАЮ"
+            kicker="УСЛУГИ"
             title={
-              <>
-                Один разработчик.
-                <br />
-                <span className="text-lime">От идеи до релиза.</span>
-              </>
+              <>Услуги и <span className="text-lime">направления</span></>
             }
-            lead="От интерфейса и веб-панели до бота, мода и сборки под Windows/Android. Выбери направление — покажу, что входит и сколько это стоит."
+            lead="От интерфейса и веб-панели до бота, мода и сборки под Windows/Android. Выбери направление — расскажу, что входит в работу."
           />
         </Reveal>
 
@@ -661,13 +655,9 @@ function Capabilities() {
             index="03"
             kicker="СТЕК И ВОЗМОЖНОСТИ"
             title={
-              <>
-                Не только мод.
-                <br />
-                <span className="text-lime">Полный стек.</span>
-              </>
+              <>Стек и <span className="text-lime">возможности</span></>
             }
-            lead="От HUD до продукта уровня личной ОС: Next.js, Supabase, AI-ассистент, local-first, Electron и Android. Ниже — то, что реально умею и за что берусь."
+            lead="Работаю с React/Next, Supabase, AI-ассистентами, Electron и Android. Ниже — то, что использую в работе."
           />
         </Reveal>
 
@@ -708,13 +698,7 @@ function Process() {
           <SectionHead
             index="04"
             kicker="ПРОЦЕСС"
-            title={
-              <>
-                Понятный процесс.
-                <br />
-                <span className="text-lime">Без сюрпризов.</span>
-              </>
-            }
+            title={<>Как проходит <span className="text-lime">работа</span></>}
             lead="Всё в тексте: Telegram или Discord. Ты описываешь задачу — я говорю цену, срок и что входит."
           />
         </Reveal>
@@ -762,14 +746,8 @@ function Faq() {
           <SectionHead
             index="05"
             kicker="ВОПРОСЫ"
-            title={
-              <>
-                Коротко
-                <br />
-                <span className="text-lime">о главном.</span>
-              </>
-            }
-            lead="Если чего-то не хватает — напиши, отвечу без «менеджера»."
+            title={<>Частые <span className="text-lime">вопросы</span></>}
+            lead="Если чего-то не хватает — напиши, отвечу."
           />
         </Reveal>
 
@@ -852,14 +830,8 @@ function Contact({ niche, setNiche }: { niche: string; setNiche: (value: string)
             <SectionHead
               index="06"
               kicker="СВЯЗЬ"
-              title={
-                <>
-                  Есть задача?
-                  <br />
-                  <span className="text-lime">Напиши.</span>
-                </>
-              }
-              lead="Выбери направление, опиши задачу и бюджет. Я отвечу, реально ли это, за сколько и когда. Без давления и созвонов."
+              title={<>Связаться <span className="text-lime">со мной</span></>}
+              lead="Выбери направление, опиши задачу и бюджет. Отвечу, подходит ли это, и назову срок."
             />
             <div className="contact__channels">
               <a className="contact-channel" href={TELEGRAM_URL} target="_blank" rel="noopener">
@@ -955,7 +927,7 @@ function Contact({ niche, setNiche }: { niche: string; setNiche: (value: string)
                   <input
                     value={budget}
                     onChange={(event) => setBudget(event.target.value)}
-                    placeholder="например, 15 000 ₽"
+                    placeholder="по желанию"
                   />
                 </label>
               </div>
