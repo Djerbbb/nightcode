@@ -10,6 +10,8 @@ local function openAdmin()
   SendNUIMessage({ action = 'openAdmin' })
 end
 
+RegisterNetEvent('ceflab:openAdmin', openAdmin)
+
 RegisterCommand('ceflab_phone', openPhone, false)
 RegisterCommand('ceflab_admin', openAdmin, false)
 

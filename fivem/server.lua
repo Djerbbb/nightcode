@@ -1,8 +1,6 @@
 RegisterCommand('admin', function(source)
-  TriggerClientEvent('ceflab:openAdmin', source)
+  if source > 0 then
+    -- Для продакшена добавьте проверку прав (ACE / ESX / QBCore / Qbox).
+    TriggerClientEvent('ceflab:openAdmin', source)
+  end
 end, false)
-
-RegisterNetEvent('ceflab:openAdmin', function()
-  -- Этот event можно вызывать с сервера после проверки прав администратора.
-  -- Клиент откроет админ-панель через NUI.
-end)

@@ -60,18 +60,34 @@ export default function App() {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "F1") {
         event.preventDefault();
-        setAdminOpen(false);
-        setPhoneOpen((value) => !value);
+        if (phoneOpen) {
+          closePhone();
+        } else {
+          if (adminOpen) closeAdmin();
+          setPhoneOpen(true);
+        }
       }
       if (event.key === "F2") {
         event.preventDefault();
-        setPhoneOpen(false);
-        setAdminOpen((value) => !value);
+        if (adminOpen) {
+          closeAdmin();
+        } else {
+          if (phoneOpen) closePhone();
+          setAdminOpen(true);
+        }
       }
       if (event.key.toLowerCase() === "h" && !event.ctrlKey && !event.metaKey && !event.altKey) {
         setHudVisible((value) => !value);
       }
-      if (event.key === "Escape") closeOverlays();
+      if (event.key === "Escape") {
+        if (phoneOpen) {
+          closePhone();
+        } else if (adminOpen) {
+          closeAdmin();
+        } else {
+          closeOverlays();
+        }
+      }
     };
 
     const onMessage = (event: MessageEvent) => {
@@ -113,7 +129,7 @@ export default function App() {
       window.removeEventListener("keydown", onKeyDown);
       window.removeEventListener("message", onMessage);
     };
-  }, [closeOverlays]);
+  }, [adminOpen, phoneOpen, closePhone, closeAdmin, closeOverlays]);
 
   return (
     <div className={`app ${isNui ? "app--nui" : ""}`}>
@@ -123,7 +139,7 @@ export default function App() {
         <div className="game-bg__vignette" />
       </div>
 
-      {!initial.clean && (
+      {!initial.clean && !isNui && (
         <header className="control-bar">
           <div className="control-bar__brand">
             <span className="control-bar__mark">C</span>
@@ -172,7 +188,7 @@ export default function App() {
         {toast}
       </div>
 
-      {!initial.clean && (
+      {!initial.clean && !isNui && (
         <div className="demo-note">
           <span>Демо-режим</span>
           <span>HUD · телефон · админ-панель</span>
