@@ -675,6 +675,10 @@ function Worlds({ onChoose }: { onChoose: (label: string) => void }) {
                     <ArrowUpRight size={15} aria-hidden="true" />
                   </button>
                 </div>
+                <a className="text-link world-card__more" href="./minecraft/">
+                  Услуги Minecraft
+                  <ArrowUpRight size={15} aria-hidden="true" />
+                </a>
               </div>
             </article>
           </Reveal>
@@ -721,6 +725,10 @@ function Worlds({ onChoose }: { onChoose: (label: string) => void }) {
                     <ArrowUpRight size={15} aria-hidden="true" />
                   </button>
                 </div>
+                <a className="text-link world-card__more" href="./cs2/">
+                  Услуги CS2
+                  <ArrowUpRight size={15} aria-hidden="true" />
+                </a>
               </div>
             </article>
           </Reveal>
@@ -1061,6 +1069,8 @@ function Footer() {
           <a href="#services">Услуги</a>
           <a href="#faq">FAQ</a>
           <a href="./guide/fivem-ui-kit/">Гайд по FiveM UI</a>
+          <a href="./minecraft/">Minecraft</a>
+          <a href="./cs2/">CS2</a>
           <a href={TELEGRAM_URL} target="_blank" rel="noopener">
             Telegram
           </a>

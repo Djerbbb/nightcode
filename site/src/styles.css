@@ -1476,6 +1476,16 @@ button {
   letter-spacing: -0.04em;
 }
 
+.world-card__more {
+  margin-top: 14px;
+  color: var(--lime);
+  font-size: 10px;
+}
+
+.world-card--cs .world-card__more {
+  color: var(--cyan);
+}
+
 .world-mock {
   position: absolute;
   top: 28px;

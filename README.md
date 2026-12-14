@@ -23,6 +23,8 @@ Vite + React 19 + TypeScript. Собирается в NUI, подключает�
 - Лендинг: https://djerbbb.github.io/nightcode/
 - Демо: https://djerbbb.github.io/nightcode/demo/
 - Гайд по установке и NUI-фокусу: https://djerbbb.github.io/nightcode/guide/fivem-ui-kit/
+- Minecraft-плагины и сборка: https://djerbbb.github.io/nightcode/minecraft/
+- CS2 / SourceMod: https://djerbbb.github.io/nightcode/cs2/
 - Видео-демо (20 сек): https://djerbbb.github.io/nightcode/downloads/nightcode-demo.webm
 - GitHub: https://github.com/Djerbbb/nightcode
 - Исходники архивом (MIT): https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip
