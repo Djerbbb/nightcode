@@ -7,19 +7,21 @@ import {
   ArrowUpRight,
   Bot,
   Check,
+  Code2,
+  Database,
   Download,
   Gamepad2,
   Layers,
+  LayoutDashboard,
   Menu,
+  MonitorSmartphone,
   Minus,
   Play,
   Plus,
   Send,
-  Server,
   Smartphone,
   Sparkles,
   X,
-  Zap,
 } from "lucide-react";
 import { faqs, marqueeItems, services, steps } from "./data";
 
@@ -156,7 +158,7 @@ function Nav() {
   const links = [
     ["Работы", "#work"],
     ["Услуги", "#services"],
-    ["Другие миры", "#worlds"],
+    ["Возможности", "#stack"],
     ["Процесс", "#process"],
     ["FAQ", "#faq"],
   ];
@@ -168,7 +170,7 @@ function Nav() {
           <span className="brand__mark">N</span>
           <span className="brand__text">
             NIGHTCODE
-            <small>game ui · mods</small>
+            <small>full-stack · game ui</small>
           </span>
         </a>
 
@@ -258,7 +260,7 @@ function Hero() {
           >
             <p className="eyebrow hero__eyebrow">
               <span className="status-dot" />
-              NIGHTCODE / GAME UI STUDIO
+              NIGHTCODE / FULL-CYCLE DEVELOPER
             </p>
             <h1>
               <span>Не просто мод.</span>
@@ -267,8 +269,8 @@ function Hero() {
               </span>
             </h1>
             <p className="hero__lead">
-              Интерфейсы и моды для FiveM, Minecraft и CS2. Делаю под ключ: код, дизайн, интеграция.
-              Без звонков и платформ — только текст и результат.
+              FiveM UI, веб-приложения, боты, Electron/Capacitor и Minecraft-моды. Делаю под ключ:
+              React/Next, Supabase, NUI. Без звонков и платформ — только текст и результат.
             </p>
             <div className="hero__actions">
               <a className="btn btn--lime" href="#work">
@@ -282,8 +284,8 @@ function Hero() {
             </div>
             <div className="hero__facts">
               <div>
-                <strong>4</strong>
-                <span>направления</span>
+                <strong>6</strong>
+                <span>направлений</span>
               </div>
               <div>
                 <strong>50/50</strong>
@@ -291,7 +293,7 @@ function Hero() {
               </div>
               <div>
                 <strong>3–14</strong>
-                <span>дней до результата</span>
+                <span>дней до первого результата</span>
               </div>
             </div>
           </motion.div>
@@ -503,11 +505,11 @@ function Work() {
 
 const serviceIcons: Record<string, ReactNode> = {
   "fivem-ui": <Smartphone size={19} aria-hidden="true" />,
-  "fivem-server": <Server size={19} aria-hidden="true" />,
+  "web-apps": <LayoutDashboard size={19} aria-hidden="true" />,
+  landings: <Layers size={19} aria-hidden="true" />,
+  bots: <Bot size={19} aria-hidden="true" />,
+  "desktop-mobile": <MonitorSmartphone size={19} aria-hidden="true" />,
   minecraft: <Gamepad2 size={19} aria-hidden="true" />,
-  cs2: <Zap size={19} aria-hidden="true" />,
-  discord: <Bot size={19} aria-hidden="true" />,
-  launcher: <Layers size={19} aria-hidden="true" />,
 };
 
 function Services({ onChoose }: { onChoose: (label: string) => void }) {
@@ -525,10 +527,10 @@ function Services({ onChoose }: { onChoose: (label: string) => void }) {
               <>
                 Один разработчик.
                 <br />
-                <span className="text-lime">Полный цикл.</span>
+                <span className="text-lime">От идеи до релиза.</span>
               </>
             }
-            lead="От одной кнопки до сервера под ключ. Выбери направление — покажу, что входит и сколько это стоит."
+            lead="От интерфейса и веб-панели до бота, мода и сборки под Windows/Android. Выбери направление — покажу, что входит и сколько это стоит."
           />
         </Reveal>
 
@@ -611,133 +613,86 @@ function Services({ onChoose }: { onChoose: (label: string) => void }) {
   );
 }
 
-function Worlds({ onChoose }: { onChoose: (label: string) => void }) {
+function Capabilities() {
+  const items = [
+    {
+      icon: <Code2 size={21} aria-hidden="true" />,
+      title: "Frontend и дизайн",
+      text: "React 19, Next.js 15, TypeScript, Tailwind, Motion. Интерфейсы, дизайн-системы, адаптив и анимации.",
+      tags: ["React 19", "Next.js 15", "TypeScript", "Tailwind", "Motion"],
+    },
+    {
+      icon: <Database size={21} aria-hidden="true" />,
+      title: "Backend и данные",
+      text: "Supabase: Auth, Postgres, RLS, Edge Functions, Storage. REST API, real-time, offline-first через IndexedDB и очередь синхронизации.",
+      tags: ["Supabase", "PostgreSQL", "RLS", "Edge Functions", "IndexedDB"],
+    },
+    {
+      icon: <Sparkles size={21} aria-hidden="true" />,
+      title: "AI и боты",
+      text: "LLM-ассистенты, роутинг запросов, карточки подтверждения действий. Telegram/Discord-боты с веб-админкой.",
+      tags: ["LLM-роутинг", "Подтверждения", "Telegram", "Discord"],
+    },
+    {
+      icon: <MonitorSmartphone size={21} aria-hidden="true" />,
+      title: "Desktop и mobile",
+      text: "Electron для Windows, Capacitor для Android. Сборка, исходники и инструкция; без публикации в сторах.",
+      tags: ["Electron", "Capacitor", "Windows", "Android"],
+    },
+    {
+      icon: <Smartphone size={21} aria-hidden="true" />,
+      title: "FiveM UI",
+      text: "HUD, телефон, админка и кастомные экраны на React + NUI. Lua-обвязка, прозрачный фон, NUI-фокус.",
+      tags: ["NUI", "Lua", "HUD", "Телефон", "Админка"],
+    },
+    {
+      icon: <Gamepad2 size={21} aria-hidden="true" />,
+      title: "Minecraft",
+      text: "Моды и плагины: Fabric, NeoForge, Paper. Предметы, команды, небольшие механики, конфиги.",
+      tags: ["Fabric", "NeoForge", "Paper", "Java"],
+    },
+  ];
+
   return (
-    <section className="section worlds" id="worlds">
+    <section className="section stack" id="stack">
       <div className="shell">
         <Reveal>
           <SectionHead
             index="03"
-            kicker="ДРУГИЕ МИРЫ"
+            kicker="СТЕК И ВОЗМОЖНОСТИ"
             title={
               <>
-                Не только GTA.
+                Не только мод.
                 <br />
-                <span className="text-lime">Тот же подход.</span>
+                <span className="text-lime">Полный стек.</span>
               </>
             }
-            lead="Minecraft и CS2 — не «нарисованные обои», а направления, с которыми я работаю. Фоны — официальные кадры игр; интерфейсы на них — концепты до заказа."
+            lead="От HUD до продукта уровня личной ОС: Next.js, Supabase, AI-ассистент, local-first, Electron и Android. Ниже — то, что реально умею и за что берусь."
           />
         </Reveal>
 
-        <div className="worlds-grid">
-          <Reveal>
-            <article className="world-card world-card--mc">
-              <img className="world-card__bg" src="./media/mc-hero.webp" alt="Minecraft — официальный кадр" />
-              <div className="world-card__shade" aria-hidden="true" />
-
-              <div className="world-mock mc-mock" aria-label="Концепт интерфейса Minecraft">
-                <div className="mc-mock__head">
-                  <span>NIGHTCODE</span>
-                  <span>Paper 1.21</span>
+        <div className="stack-grid">
+          {items.map((item, index) => (
+            <Reveal key={item.title} delay={index * 0.05}>
+              <article className="stack-card">
+                <span className="stack-card__icon">{item.icon}</span>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+                <div className="stack-card__tags">
+                  {item.tags.map((tag) => (
+                    <span key={tag}>{tag}</span>
+                  ))}
                 </div>
-                <div className="mc-mock__row">
-                  <span>TPS</span>
-                  <b>20.0</b>
-                </div>
-                <div className="mc-mock__row">
-                  <span>Онлайн</span>
-                  <b>412</b>
-                </div>
-                <div className="mc-mock__tip">
-                  <strong>Северный клинок</strong>
-                  <span>Урон: +7</span>
-                  <em>concept · custom item</em>
-                </div>
-              </div>
-
-              <div className="world-card__body">
-                <span className="world-card__label">MINECRAFT · PAPER / FOLIA</span>
-                <h3>Плагины, которые держат онлайн.</h3>
-                <p>
-                  Кастомные механики, мини-игры, оптимизация TPS и донат-интеграции. Не плагин за 500 ₽
-                  — система, которая работает под нагрузкой.
-                </p>
-                <div className="world-card__chips">
-                  <span>Java 21</span>
-                  <span>Folia ready</span>
-                  <span>ЮKassa / Telegram</span>
-                </div>
-                <div className="world-card__bottom">
-                  <span className="world-card__price">от 5 900 ₽</span>
-                  <button className="mini-cta mini-cta--dark" type="button" onClick={() => onChoose("Minecraft: плагин / сборка")}>
-                    Обсудить Minecraft
-                    <ArrowUpRight size={15} aria-hidden="true" />
-                  </button>
-                </div>
-                <a className="text-link world-card__more" href="./minecraft/">
-                  Услуги Minecraft
-                  <ArrowUpRight size={15} aria-hidden="true" />
-                </a>
-              </div>
-            </article>
-          </Reveal>
-
-          <Reveal delay={0.08}>
-            <article className="world-card world-card--cs">
-              <img className="world-card__bg" src="./media/cs2-hero.webp" alt="Counter-Strike 2 — официальный кадр" />
-              <div className="world-card__shade" aria-hidden="true" />
-
-              <div className="world-mock cs-mock" aria-label="Концепт интерфейса CS2">
-                <div className="cs-mock__top">
-                  <span>COMPETITIVE · MIRAGE</span>
-                  <b>1:42</b>
-                </div>
-                <div className="cs-mock__score">
-                  <span>CT</span>
-                  <strong>7</strong>
-                  <i>:</i>
-                  <strong>5</strong>
-                  <span>T</span>
-                </div>
-                <div className="cs-mock__foot">
-                  <span>SourceMod</span>
-                  <span>concept</span>
-                </div>
-              </div>
-
-              <div className="world-card__body">
-                <span className="world-card__label">CS2 · SOURCEMOD</span>
-                <h3>Плагины, которые не бесят игроков.</h3>
-                <p>
-                  Кастомные режимы, магазин, донат и статистика. Пишу на SourcePawn, подключаю MySQL и
-                  веб-панели. Проверяю на локальном сервере.
-                </p>
-                <div className="world-card__chips">
-                  <span>SourcePawn</span>
-                  <span>MySQL</span>
-                  <span>LR WEB</span>
-                </div>
-                <div className="world-card__bottom">
-                  <span className="world-card__price">от 3 900 ₽</span>
-                  <button className="mini-cta mini-cta--dark" type="button" onClick={() => onChoose("CS2 / SourceMod")}>
-                    Обсудить CS2
-                    <ArrowUpRight size={15} aria-hidden="true" />
-                  </button>
-                </div>
-                <a className="text-link world-card__more" href="./cs2/">
-                  Услуги CS2
-                  <ArrowUpRight size={15} aria-hidden="true" />
-                </a>
-              </div>
-            </article>
-          </Reveal>
+              </article>
+            </Reveal>
+          ))}
         </div>
 
         <Reveal>
-          <p className="worlds-note">
-            Minecraft и CS2: фоны — официальные кадры игр, интерфейсы — концепты. FiveM-кит выше —
-            рабочий код с открытыми исходниками.
+          <p className="stack-note">
+            Не беру: CS2/SourceMod, античит, полную сборку сервера, игры на Unity/Unreal и
+            мобильные приложения с публикацией в сторах «за меня». Если задача вне стека — скажу
+            сразу.
           </p>
         </Reveal>
       </div>
@@ -1057,20 +1012,20 @@ function Footer() {
           <span className="brand__mark">N</span>
           <span className="brand__text">
             NIGHTCODE
-            <small>game ui · mods</small>
+            <small>full-stack · game ui</small>
           </span>
         </a>
         <p>
-          FiveM UI · Minecraft · CS2 · Discord · лаунчеры. Делаю сам, отвечаю текстом, оплата на
-          карту.
+          FiveM UI · веб-приложения · боты · Minecraft-моды · Electron/Capacitor. Делаю сам,
+          отвечаю текстом, оплата на карту.
         </p>
         <div className="footer__links">
           <a href="#work">Работы</a>
           <a href="#services">Услуги</a>
+          <a href="#stack">Возможности</a>
           <a href="#faq">FAQ</a>
           <a href="./guide/fivem-ui-kit/">Гайд по FiveM UI</a>
           <a href="./minecraft/">Minecraft</a>
-          <a href="./cs2/">CS2</a>
           <a href={TELEGRAM_URL} target="_blank" rel="noopener">
             Telegram
           </a>
@@ -1079,8 +1034,8 @@ function Footer() {
       <div className="shell footer__bottom">
         <span>© 2026 NIGHTCODE</span>
         <span>
-          Фоны: официальные кадры GTA V Enhanced (Steam), Minecraft (Microsoft Store), CS2 (Steam).
-          Интерфейсы Minecraft/CS2 — концепты. Не связан с Rockstar Games, Mojang, Valve.
+          Фоны: официальные кадры GTA V Enhanced (Steam) и Minecraft (Microsoft Store). Панель
+          Minecraft на сайте — концепт. Не связан с Rockstar Games, Mojang, Valve.
         </span>
       </div>
     </footer>
@@ -1106,7 +1061,7 @@ export default function App() {
         <Marquee />
         <Work />
         <Services onChoose={chooseNiche} />
-        <Worlds onChoose={chooseNiche} />
+        <Capabilities />
         <Process />
         <Faq />
         <Contact niche={niche} setNiche={setNiche} />

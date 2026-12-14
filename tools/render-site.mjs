@@ -27,7 +27,7 @@ const browser = await chromium.launch({ executablePath: chrome, headless: true, 
   await page.waitForTimeout(1200);
   await page.screenshot({ path: path.join(out, "site-hero-reduced.png") });
   await page.screenshot({ path: path.join(out, "site-full.png"), fullPage: true });
-  for (const id of ["work", "services", "worlds", "process", "faq", "contact"]) {
+  for (const id of ["work", "services", "stack", "process", "faq", "contact"]) {
     const loc = page.locator(`#${id}`);
     if (await loc.count()) {
       await loc.scrollIntoViewIfNeeded();

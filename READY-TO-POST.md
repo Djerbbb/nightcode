@@ -4,10 +4,11 @@
 
 Ссылки:
 - Лендинг: https://djerbbb.github.io/nightcode/
-- Демо: https://djerbbb.github.io/nightcode/demo/
+- Возможности и стек: https://djerbbb.github.io/nightcode/#stack
+- Демо FiveM: https://djerbbb.github.io/nightcode/demo/
 - Видео (20 сек): https://djerbbb.github.io/nightcode/downloads/nightcode-demo.webm
 - GitHub: https://github.com/Djerbbb/nightcode
-- Исходники (MIT): https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip
+- Minecraft-моды: https://djerbbb.github.io/nightcode/minecraft/
 - Связь: @djerbbb
 
 ---
@@ -20,7 +21,7 @@
 > Демо: https://djerbbb.github.io/nightcode/demo/
 > Видео: https://djerbbb.github.io/nightcode/downloads/nightcode-demo.webm
 >
-> Если у тебя или знакомых есть игровой сервер — пусть напишут в @djerbbb. Делаю ещё Minecraft-плагины, CS2 и Discord-ботов.
+> Если у тебя или знакомых есть игровой сервер или веб-проект — пусть напишут в @djerbbb. Делаю ещё Minecraft-моды, веб-приложения, ботов и Electron/Capacitor.
 
 ---
 
@@ -37,29 +38,29 @@
 
 ## 3. Minecraft (RU, где разрешено)
 
-> Делаю кастомные плагины и оптимизацию для Paper/Folia: механики, мини-игры, TPS/лаги, донат-интеграции, сборка под ключ. Не плагин за 500 ₽ — беру задачи, где важны стабильность и удержание.
+> Делаю кастомные моды и плагины для Minecraft: Fabric, NeoForge, Paper. Предметы, команды, простые механики, конфиги и интеграции. Сначала рабочий прототип и тест на сервере, потом расширение.
 >
-> Примеры и цены: https://djerbbb.github.io/nightcode/minecraft/
+> Цены и детали: https://djerbbb.github.io/nightcode/minecraft/
 >
-> Если у тебя сервер с онлайном 50+ и болит TPS или нужна кастомная механика — напиши в @djerbbb, посмотрю бесплатно.
+> Нужна механика или доработка — напиши в @djerbbb, обсудим ТЗ.
 
 ---
 
-## 4. CS2 / SourceMod (RU, где разрешено)
+## 4. Веб-приложения, боты и автоматизация (RU)
 
-> Пишу кастомные плагины и сборки для CS2/SourceMod: режимы, магазин/донат, кейсы, статистика, античит-конфиги, MySQL/LR WEB. Без читов и обхода лицензий.
+> Делаю веб-приложения и панели на Next.js / React / TypeScript + Supabase: авторизация, роли, база, графики, real-time, AI-ассистенты. Плюс Telegram/Discord-боты с админкой, Electron для Windows и Capacitor для Android.
 >
-> Портфолио и цены: https://djerbbb.github.io/nightcode/cs2/
+> Стек и примеры: https://djerbbb.github.io/nightcode/#stack
 >
-> Нужен плагин или доработка — напиши в @djerbbb, обсудим ТЗ текстом.
+> Нужен продукт, панель или бот — напиши в @djerbbb. Работаю по тексту, 50% вперёд и 50% после демо.
 
 ---
 
 ## 5. Discord-сообщества (RU/EN)
 
-> Делаю ботов для игровых сообществ: верификация, роли, тикеты, статус сервера, донат-алерты, модерация. Node.js/TypeScript, база, админка. Плюс могу собрать всё в один стиль: бот + лендинг + лаунчер.
+> Делаю ботов для игровых сообществ: верификация, роли, тикеты, статус сервера, донат-алерты, модерация. Node.js/TypeScript, база, админка. Могу собрать всё в одном стиле: бот + лендинг + веб-панель.
 >
-> Примеры: https://djerbbb.github.io/nightcode/
+> Примеры и стек: https://djerbbb.github.io/nightcode/#stack
 >
 > Если нужен бот под твой сервер — напиши в @djerbbb.
 
@@ -67,10 +68,11 @@
 
 ## 6. Тёплым знакомым (личным сообщением, не всем подряд)
 
-> Привет! Запустил новое направление — интерфейсы и плагины для игровых серверов (FiveM, Minecraft, CS2, Discord).
+> Привет! Запустил новое направление — FiveM UI, веб-приложения, боты и Minecraft-моды.
 >
-> Если у тебя или знакомых есть сервер, которому нужен HUD/телефон/админка или кастомный плагин — скинь контакт или перешли это сообщение. Первым 3 клиентам сделаю дешевле за отзыв.
+> Если у тебя или знакомых есть игровой сервер или веб-проект, которому нужен HUD/телефон/админка, панель, бот или мод — скинь контакт или перешли это сообщение. Первым 3 клиентам сделаю дешевле за отзыв.
 >
+> Сайт: https://djerbbb.github.io/nightcode/
 > Демо: https://djerbbb.github.io/nightcode/demo/
 
 ---
