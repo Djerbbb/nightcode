@@ -6,6 +6,7 @@
 - Лендинг: https://djerbbb.github.io/nightcode/
 - Демо: https://djerbbb.github.io/nightcode/demo/
 - Видео (20 сек): https://djerbbb.github.io/nightcode/downloads/nightcode-demo.webm
+- GitHub: https://github.com/Djerbbb/nightcode
 - Исходники (MIT): https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip
 - Связь: @djerbbb
 
@@ -15,6 +16,7 @@
 
 > Сделал открытый UI-кит для FiveM: HUD, телефон и админ-панель на React. Можно потыкать в браузере.
 >
+> Сайт: https://djerbbb.github.io/nightcode/
 > Демо: https://djerbbb.github.io/nightcode/demo/
 > Видео: https://djerbbb.github.io/nightcode/downloads/nightcode-demo.webm
 >
@@ -27,7 +29,7 @@
 > Released a free open-source React UI kit for FiveM: HUD, phone (messages/bank/jobs/taxi) and admin panel (players/reports/logs/actions). React 19 + TypeScript + Vite, NUI + Lua included, MIT.
 >
 > Demo: https://djerbbb.github.io/nightcode/demo/
-> Source: https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip
+> Source: https://github.com/Djerbbb/nightcode
 >
 > Custom UI / ESX-QBCore-Qbox integrations: Telegram @djerbbb. 50% upfront, text-only, RU card.
 
