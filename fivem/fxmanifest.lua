@@ -11,7 +11,8 @@ ui_page 'web/index.html'
 
 files {
   'web/index.html',
-  'web/assets/*'
+  'web/assets/*',
+  'web/backdrop.jpg'
 }
 
 client_script 'client.lua'

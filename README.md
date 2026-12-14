@@ -1,7 +1,11 @@
 # NIGHTCODE · CEF.LAB — FiveM UI Kit
 
 Открытый React-кит интерфейсов для FiveM: **HUD**, **игровой телефон** и **админ-панель**.  
-Next.js не нужен: Vite + React 19 + TypeScript + чистый CSS. Собирается в NUI, подключается к Lua.
+Vite + React 19 + TypeScript. Собирается в NUI, подключается к Lua.
+
+Сайт-портфолио — отдельное React-приложение в `site/`: Motion, Lenis, Lucide, собственный дизайн.
+Демо-стенд использует обложку с реальным кадром GTA V Enhanced; в FiveM фон автоматически
+отключается (`window.invokeNative` → `html.is-nui`), и NUI становится прозрачным.
 
 ![HUD](screens/01-hud.png)
 
@@ -13,6 +17,7 @@ Next.js не нужен: Vite + React 19 + TypeScript + чистый CSS. Соб
 - **Демо-режим** — кнопки в верхней панели или клавиши `F1` / `F2` / `H`.
 - **NUI-интеграция** — `fxmanifest.lua`, `client.lua`, `server.lua`, события открытия/закрытия.
 - **Живое демо** — `docs/demo/index.html` (или GitHub Pages после публикации).
+- **Сайт-портфолио** — `site/` → `docs/index.html` (React + Motion + Lenis).
 
 **Публичные ссылки сейчас:**
 - Лендинг: https://djerbbb.github.io/nightcode/
@@ -20,7 +25,6 @@ Next.js не нужен: Vite + React 19 + TypeScript + чистый CSS. Соб
 - Видео-демо (20 сек): https://djerbbb.github.io/nightcode/downloads/nightcode-demo.webm
 - GitHub: https://github.com/Djerbbb/nightcode
 - Исходники архивом (MIT): https://djerbbb.github.io/nightcode/downloads/nightcode-fivem-ui-kit.zip
-- Резервное зеркало (Tailscale): https://dsh-laptop.tail2bd678.ts.net:8443/
 
 ![Админ-панель](screens/06-admin.png)
 
@@ -47,7 +51,21 @@ npm run build:all
 Что делает:
 - `npm run build` — TypeScript + Vite, результат в `dist/`.
 - `node scripts/copy-build.mjs` — копирует `dist/` в `fivem/web/` и `docs/demo/`.
-- `docs/index.html` — лендинг NIGHTCODE; `docs/demo/` — собранное демо для GitHub Pages.
+- `docs/demo/` — собранное демо; `docs/index.html` — лендинг из `site/`.
+
+### Сайт-портфолио
+
+```bash
+cd site
+npm install
+npm run build
+```
+
+Сборка кладёт готовый лендинг в `docs/` (не удаляя `docs/demo/`, `docs/media/` и `docs/downloads/`).
+Для разработки: `npm run dev` в папке `site/` (порт 4310).
+
+Использованы: React 19, Vite 8, TypeScript, Motion, Lenis, Lucide; приёмы spotlight-карточек,
+бегущей строки, parallax-героя и accordion в духе Aceternity UI / Magic UI / React Bits.
 
 ## Установка в FiveM
 
@@ -95,6 +113,8 @@ src/
   styles.css
 docs/                   лендинг + docs/demo (GitHub Pages)
 screens/                скриншоты для портфолио
+site/                   исходники React-лендинга (сборка → docs/)
+public/backdrop.jpg     фон демо-стенда: официальный кадр GTA V Enhanced
 ```
 
 ## Кастомизация
@@ -128,6 +148,9 @@ MIT. Можно использовать в коммерческих серве�
 
 ## Дисклеймер
 
-Это независимый демо-проект. Не связан с Rockstar Games, Cfx.re или Mojang.  
+Это независимый демо-проект. Не связан с Rockstar Games, Cfx.re, Mojang или Valve.  
 Все имена, суммы и сервер в демо вымышлены.  
+Фоны: официальный кадр GTA V Enhanced (Steam), официальные кадры Minecraft (Microsoft Store)
+и CS2 (Steam) — используются для демонстрации интерфейсов; права принадлежат правообладателям.
+Minecraft/CS2-интерфейсы на лендинге — концепты, а не скриншоты готовых плагинов.
 Не используем пиратские клиенты, читы и обход лицензий.

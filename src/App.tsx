@@ -5,8 +5,6 @@ import { Icon } from "./components/Icon";
 import { Phone, type PhoneApp } from "./components/Phone";
 import { currentPlayer } from "./data";
 
-const buildings = [28, 45, 36, 62, 51, 34, 72, 58, 41, 65, 48, 80, 55, 38, 66, 44, 70, 52, 36, 60, 47, 74, 43, 56];
-
 function readInitialState() {
   const params = new URLSearchParams(window.location.search);
   const view = params.get("view");
@@ -23,6 +21,9 @@ function readInitialState() {
 
 export default function App() {
   const initial = useRef(readInitialState()).current;
+  const isNui =
+    typeof window !== "undefined" &&
+    typeof (window as unknown as { invokeNative?: unknown }).invokeNative === "function";
   const [hudVisible, setHudVisible] = useState(initial.hudVisible);
   const [phoneOpen, setPhoneOpen] = useState(initial.phoneOpen);
   const [adminOpen, setAdminOpen] = useState(initial.adminOpen);
@@ -50,6 +51,10 @@ export default function App() {
     setAdminOpen(false);
     fetch("https://ceflab-ui/closeAdmin", { method: "POST", body: "{}" }).catch(() => undefined);
   }, []);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("is-nui", isNui);
+  }, [isNui]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -111,16 +116,10 @@ export default function App() {
   }, [closeOverlays]);
 
   return (
-    <div className="app">
+    <div className={`app ${isNui ? "app--nui" : ""}`}>
       <div className="game-bg" aria-hidden="true">
-        <div className="game-bg__glow game-bg__glow--warm" />
-        <div className="game-bg__glow game-bg__glow--cool" />
-        <div className="skyline">
-          {buildings.map((height, index) => (
-            <span key={index} style={{ height: `${height}%`, left: `${index * 4.25}%`, width: "5.2%", animationDelay: `${index * -0.13}s` }} />
-          ))}
-        </div>
-        <div className="game-bg__road" />
+        <img className="game-bg__image" src="./backdrop.jpg" alt="" />
+        <div className="game-bg__shade" />
         <div className="game-bg__vignette" />
       </div>
 

@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "build:all": "npm run build && node scripts/copy-build.mjs"
+    "build:all": "npm run build && node scripts/copy-build.mjs",
+    "build:site": "npm --prefix site run build"
   },
   "dependencies": {
     "react": "^19.0.0",
